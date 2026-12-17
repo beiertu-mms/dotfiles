@@ -4,6 +4,7 @@
 [user]
 	name = Tung Beier
 	email = beiertu@mediamarktsaturn.com
+	signingkey = /home/tung/.ssh/github_signing_ed25519.pub
 [core]
 	editor = nvim
 	fileMode = false
@@ -22,6 +23,7 @@
 	colorMoved = default
 [commit]
 	template = ~/.config/git/templates/commit_msg.txt
+	gpgsign = true
 [alias]
 	i = init
 	st = status -sb --show-stash
@@ -72,3 +74,7 @@
 [rerere]
 	enabled = true
 	autoupdate = true
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	allowedSignersFile = /home/tung/.ssh/allowed_signers
